@@ -1,5 +1,11 @@
 ﻿namespace ConfigurationBasics.Models
 {
+    /// <summary>
+    /// My Settings Option class to bind configuration settings
+    /// It is strongly recommended to use Options Pattern to retrieve configuration settings in ASP.NET Core applications.
+    /// Its should be used to represent a group of related settings.
+    /// It should contain all the non abstract properties to hold configuration values.
+    /// </summary>
     public class MySettingsOption
     {
         /// <summary>

@@ -4,6 +4,12 @@ using Microsoft.Extensions.Options;
 
 namespace ConfigurationBasics.Controllers
 {
+    /// <summary>
+    /// Configuration Controller to demonstrate various configuration retrieval methods
+    /// Configuration means settings required for application to run.
+    /// It contains settings like connection strings, API keys, external service URLs, feature flags, and other environment-specific settings.
+    /// Configuration can be retrieved using IConfiguration interface, Options Pattern, Secret Manager, and from JSON files.
+    /// </summary>
     [ApiController]
     [Route("api/configuration")]
     public class ConfigurationController : Controller
