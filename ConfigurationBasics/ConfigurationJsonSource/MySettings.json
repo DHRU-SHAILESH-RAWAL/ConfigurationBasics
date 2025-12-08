@@ -1,0 +1,6 @@
+{
+  "PaymentGateway": {
+    "Url": "https://api.stripe.com",
+    "RetryCount": 3
+  }
+}
